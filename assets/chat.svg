@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Animated chat introduction with Biswajit Baral">
 <rect width="1200" height="620" rx="18" fill="#050d1d"/>
 <style>
-@keyframes msg{0%{opacity:0;transform:translateY(16px) scale(.97)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes msg{0%{opacity:0;transform:translateY(22px) scale(.94)}60%{opacity:1}100%{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes chatfade{0%,86%{opacity:1}92%,96%{opacity:0}100%{opacity:1}}
 .chatloop{animation:chatfade 18s linear infinite}
 @keyframes dotfade{0%,58%{opacity:1}64%,96%{opacity:0}100%{opacity:1}}
 .tdots{animation:dotfade 18s linear infinite}
-.msg{opacity:0;transform-box:fill-box;transform-origin:center;animation:msg .55s ease-out forwards}
+.msg{opacity:0;transform-box:fill-box;transform-origin:center;will-change:transform,opacity;animation:msg .65s cubic-bezier(.34,1.4,.64,1) forwards}
 @keyframes dot{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
 .tdot{animation:dot 1.2s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){.msg,.tdot,.chatloop,.tdots{animation:none}.msg{opacity:1}}
