@@ -1,38 +1,14 @@
-<h1 align="center">Biswajit Baral</h1>
-
 <p align="center">
   <img src="./assets/ring.svg" alt="Biswajit Baral circular portrait with rotating ring and orbiting engineering icons; Mechanical and M&E Services, Technician Intern in Singapore, HVAC plumbing electrical, Kaizen and 5S" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/hero.svg" alt="Animated terminal-style profile hero for Biswajit Baral: clear particle portrait morphing into a gear and an HVAC fan, beside a SYSTEM.INFO panel with his real role, field, education and contact" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mr-biswajit-baral&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=040814&amp;title_color=f59e0b&amp;text_color=fde68a&amp;icon_color=f97316&amp;hide_border=true" alt="Biswajit Baral's live GitHub statistics" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=mr-biswajit-baral&amp;background=040814&amp;ring=f59e0b&amp;fire=f97316&amp;currStreakLabel=fde68a&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;sideLabels=fde68a&amp;dates=94a3b8&amp;hide_border=true" alt="Biswajit Baral's live GitHub contribution streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="./assets/crane.svg" alt="Animated crane lifting a gear: building in public, one real update at a time" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/f97316/mr-biswajit-baral" alt="Biswajit Baral's live GitHub contribution graph" width="100%" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/biswajit-baral-431154387">
-    <img src="https://img.shields.io/badge/LinkedIn-Biswajit%20Baral-0A66C2?style=for-the-badge" alt="Connect with Biswajit Baral on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Biswajit%20Baral-f59e0b?style=for-the-badge" alt="Connect with Biswajit Baral on LinkedIn" />
   </a>
-  <a href="https://github.com/mr-biswajit-baral">
-    <img src="https://img.shields.io/badge/GitHub-mr--biswajit--baral-181717?style=for-the-badge&logo=github&logoColor=white" alt="Biswajit Baral on GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Singapore-Hotel%20Engineering-0369a1?style=for-the-badge" alt="Based in Singapore, hotel engineering" />
-  <img src="https://img.shields.io/badge/Odisha%2C%20India-Origin-2563eb?style=for-the-badge" alt="Originally from Odisha, India" />
 </p>
 
----
+## Intro
 
 <p align="center">
   <img src="./assets/chat.svg" alt="Animated intro: Biswajit is a Mechanical and M&E hotel engineering intern in Singapore maintaining HVAC, plumbing, electrical and fire-safety systems at Four Seasons, using preventive maintenance, root-cause fault finding, Kaizen and 5S, with BTech Mechanical in progress" width="100%" />
@@ -44,14 +20,11 @@ I am **Biswajit Baral**, from Odisha, India, currently based in Singapore. My ba
 
 I am learning how building systems really work — HVAC, plumbing, electrical, fire safety — and how preventive maintenance and careful fault finding keep a hotel running reliably for guests. I am at intern level, building experience every day, with a long-term interest in energy systems, BMS, and data-centre critical infrastructure.
 
-## Engineering Focus
+## System Profile
 
-- Reliable building services — HVAC, plumbing, electrical, fire safety
-- Preventive maintenance before breakdowns
-- Root-cause fault finding, not guesswork
-- Safe MEP operations, every job, every time
-- Continuous improvement through Kaizen and 5S
-- Learning hotel-engineering practice at intern level
+<p align="center">
+  <img src="./assets/hero.svg" alt="Animated terminal-style profile hero for Biswajit Baral: clear particle portrait morphing into a gear and an HVAC fan, beside a SYSTEM.INFO panel with his real role, field, education and contact" width="92%" />
+</p>
 
 ## Engineering Stack
 
@@ -65,17 +38,11 @@ Areas from my M&E training and current internship — learning at intern level.
 
 | Area | Current level | Basis |
 | --- | --- | --- |
-| HVAC maintenance | Learning · intern level | M&E training; current hotel-engineering internship |
-| MEP systems | Hands-on training | World Skill Center M&E programme |
-| Facility maintenance | Hands-on training · intern level | World Skill Center training; current internship |
-| Plant-room operations | Hands-on training | World Skill Center training |
-| Piping and plumbing | Hands-on training | World Skill Center training |
-| Fire detection systems | Hands-on training | World Skill Center training; visitor demonstration |
-| Electrical troubleshooting | Learning · developing | M&E training; current internship |
-| Preventive maintenance | Learning · intern level | Current internship |
-| Fault finding | Learning · developing | Current internship |
-| Kaizen | Hands-on exposure | Kaizen recognition at MAHLE ANAND Thermal Systems, 2022 |
-| 5S | Hands-on exposure | Training and workplace practice |
+| HVAC · plumbing · electrical | Learning · intern level | M&E training; current internship |
+| MEP · facility · plant-room | Hands-on training | World Skill Center M&E programme |
+| Fire detection systems | Hands-on training | World Skill Center; visitor demonstration |
+| Preventive maintenance · fault finding | Learning · developing | Current internship |
+| Kaizen · 5S | Hands-on exposure | Kaizen recognition at MAHLE, 2022 |
 | Hotel guest-room engineering | Learning · intern level | Current internship |
 
 ## Featured Work
@@ -107,6 +74,23 @@ Areas from my M&E training and current internship — learning at intern level.
 - **Diploma, Mechanical Engineering** — Govt. Polytechnic Puri · 2018–2021
   Final-year project: electric bike.
 
+## GitHub Activity
+
+Live, real numbers — new account, building in public.
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mr-biswajit-baral&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=040814&amp;title_color=f59e0b&amp;text_color=fde68a&amp;icon_color=f97316&amp;hide_border=true" alt="Biswajit Baral's live GitHub statistics" width="420" />
+  <img src="https://streak-stats.demolab.com?user=mr-biswajit-baral&amp;background=040814&amp;ring=f59e0b&amp;fire=f97316&amp;currStreakLabel=fde68a&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;sideLabels=fde68a&amp;dates=94a3b8&amp;hide_border=true" alt="Biswajit Baral's live GitHub contribution streak" width="420" />
+</p>
+
+<p align="center">
+  <img src="./assets/crane.svg" alt="Animated crane lifting a gear: building in public, one real update at a time" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/f97316/mr-biswajit-baral" alt="Biswajit Baral's live GitHub contribution graph" width="100%" />
+</p>
+
 ## Contact
 
 LinkedIn is my public contact: **[linkedin.com/in/biswajit-baral-431154387](https://www.linkedin.com/in/biswajit-baral-431154387)**
@@ -114,7 +98,5 @@ LinkedIn is my public contact: **[linkedin.com/in/biswajit-baral-431154387](http
 <p align="center">
   <img src="./assets/marquee.svg" alt="Scrolling engineering areas: HVAC, plumbing, electrical, fire safety, MEP, preventive maintenance, fault finding, Kaizen, 5S, safety first, hotel engineering" width="100%" />
 </p>
-
----
 
 <p align="center"><i>Behind every comfortable guest is a system that works — I am learning to keep it that way.</i></p>
