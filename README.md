@@ -88,7 +88,7 @@ Live, real numbers — new account, building in public.
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/f97316/mr-biswajit-baral" alt="Biswajit Baral's live GitHub contribution graph" width="100%" />
+  <img src="https://ghchart.rshah.org/f97316/mr-biswajit-baral" alt="Biswajit Baral's live GitHub contribution graph" width="96%" />
 </p>
 
 ## Contact
