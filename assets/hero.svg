@@ -2,7 +2,7 @@
 <style>
 @keyframes morph{0%,20%{transform:translate(0,0)}36%,52%{transform:translate(var(--gx),var(--gy))}68%,84%{transform:translate(var(--fx),var(--fy))}100%{transform:translate(0,0)}}
 circle.pt{animation:morph 16s ease-in-out infinite}
-@keyframes head{0%{opacity:0;transform:translateY(10px)}4%,23%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes head{0%{opacity:0;transform:translateY(10px)}3%,25%{opacity:1;transform:translateY(0)}28%,100%{opacity:0;transform:translateY(-8px)}}
 .hl{opacity:0;animation:head 16s ease-in-out infinite}
 @keyframes scan{0%{transform:translateY(0);opacity:0}3%{opacity:.25}20%{transform:translateY(500px);opacity:.25}24%,100%{transform:translateY(500px);opacity:0}}
 .scan{animation:scan 16s linear infinite}
