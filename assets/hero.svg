@@ -18,7 +18,7 @@ circle.pt{animation:morph 16s ease-in-out infinite}
 <text class="hl" style="animation-delay:-1s" x="1170" y="52" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="37" font-weight="700" fill="#ffdfb3">Mechanical + M&amp;E Services</text>
 <text class="hl" style="animation-delay:4s" x="1170" y="52" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="37" font-weight="700" fill="#ffdfb3">Hotel Engineering · Singapore</text>
 <text class="hl" style="animation-delay:8s" x="1170" y="52" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="37" font-weight="700" fill="#ffdfb3">HVAC | Plumbing | Electrical</text>
-<text class="hl" style="animation-delay:12s" x="1170" y="52" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="37" font-weight="700" fill="#ffdfb3">Kaizen | 5S | Reliability</text>
+<text class="hl" style="animation-delay:12s" x="1170" y="52" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="37" font-weight="700" fill="#ffdfb3">Kaizen | 5S | Preventive Maint.</text>
 <rect x="24" y="78" width="1152" height="598" rx="10" fill="#050d1d" stroke="url(#edge)" stroke-width="2.4" filter="url(#glow)"/>
 <circle cx="54" cy="104" r="7.5" fill="#f87171"/>
 <circle cx="81" cy="104" r="7.5" fill="#fbbf24"/>
