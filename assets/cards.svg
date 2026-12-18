@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-label="Biswajit Baral featured work cards">
+<rect width="1200" height="480" rx="18" fill="#050d1d"/>
+<style>
+@keyframes rise{0%{opacity:0;transform:translateY(26px)}6%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+.card{opacity:0;animation:rise 16s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-320px) skewX(-18deg)}100%{transform:translateX(1400px) skewX(-18deg)}}
+.sweep{animation:sweep 5.5s ease-in-out infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mq{animation:marquee 22s linear infinite}
+@media (prefers-reduced-motion:reduce){.card,.sweep,.mq{animation:none}.card{opacity:1}}
+</style>
+<defs><clipPath id="cards"><rect x="24" y="24" width="1152" height="330" rx="18"/></clipPath></defs>
+<g class="card" style="animation-delay:0.00s"><rect x="36" y="36" width="364" height="300" rx="18" fill="#081426" stroke="#f97316" stroke-width="2.4"/><rect x="36" y="36" width="364" height="64" rx="18" fill="#f97316"/><text x="62" y="78" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#111827">01 · ELECTRIC BIKE</text>
+<text x="62" y="152" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">Diploma final-year project:</text>
+<text x="62" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">conventional bicycle converted</text>
+<text x="62" y="220" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">to an electric bike — motor,</text>
+<text x="62" y="254" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">battery, wiring, testing.</text>
+<circle cx="362" cy="298" r="17" fill="none" stroke="#f97316" stroke-width="2.4"/><text x="362" y="306" text-anchor="middle" font-size="19" fill="#f97316">↗</text></g>
+<g class="card" style="animation-delay:0.45s"><rect x="424" y="36" width="364" height="300" rx="18" fill="#081426" stroke="#eab308" stroke-width="2.4"/><rect x="424" y="36" width="364" height="64" rx="18" fill="#eab308"/><text x="450" y="78" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#111827">02 · KAIZEN — MAHLE</text>
+<text x="450" y="152" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">Kaizen recognition earned</text>
+<text x="450" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">in 2022 as Operating</text>
+<text x="450" y="220" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">Engineer Trainee, MAHLE</text>
+<text x="450" y="254" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">ANAND Thermal Systems, Pune.</text>
+<circle cx="750" cy="298" r="17" fill="none" stroke="#eab308" stroke-width="2.4"/><text x="750" y="306" text-anchor="middle" font-size="19" fill="#eab308">↗</text></g>
+<g class="card" style="animation-delay:0.90s"><rect x="812" y="36" width="364" height="300" rx="18" fill="#081426" stroke="#22c55e" stroke-width="2.4"/><rect x="812" y="36" width="364" height="64" rx="18" fill="#22c55e"/><text x="838" y="78" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#111827">03 · FIRE DETECTION</text>
+<text x="838" y="152" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">Demonstrated fire detection</text>
+<text x="838" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">systems to Kawasaki and</text>
+<text x="838" y="220" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">BMW visitors while training</text>
+<text x="838" y="254" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#e8edf7">at World Skill Center.</text>
+<circle cx="1138" cy="298" r="17" fill="none" stroke="#22c55e" stroke-width="2.4"/><text x="1138" y="306" text-anchor="middle" font-size="19" fill="#22c55e">↗</text></g>
+<g clip-path="url(#cards)"><rect class="sweep" x="0" y="24" width="110" height="330" fill="#ffffff" opacity=".07"/></g>
+<g class="mq"><text x="24" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="21" fill="#94a3b8">Thanks for stopping by — Behind every comfortable guest is a system that works · Thanks for stopping by — Behind every comfortable guest is a system that works · Thanks for stopping by — Behind every comfortable guest is a system that works · </text></g>
+<text x="600" y="462" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-style="italic" fill="#f59e0b">I am learning to keep it that way.</text>
+</svg>

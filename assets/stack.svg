@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Biswajit Baral engineering stack floating bubbles">
+<rect width="1200" height="560" rx="18" fill="#050d1d"/>
+<style>
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.bub{animation:float 5s ease-in-out infinite}
+@keyframes dash{to{stroke-dashoffset:-40}}
+.link{stroke-dasharray:5 7;animation:dash 2.4s linear infinite}
+@media (prefers-reduced-motion:reduce){.bub,.link{animation:none}}
+</style>
+<text x="48" y="58" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#e8edf7">⚙ Engineering Stack</text>
+<text x="600" y="128" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#f59e0b">BUILDING SERVICES</text>
+<line class="link" x1="90" y1="180" x2="1110" y2="180" stroke="#334155" stroke-width="1.6"/>
+<g class="bub" style="animation-delay:1.3s"><circle cx="190" cy="180" r="42" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/><text x="190" y="192" text-anchor="middle" font-size="34">❄</text><text x="190" y="250" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">HVAC</text></g>
+<g class="bub" style="animation-delay:2.0s"><circle cx="465" cy="180" r="42" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/><text x="465" y="192" text-anchor="middle" font-size="34">💧</text><text x="465" y="250" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Plumbing</text></g>
+<g class="bub" style="animation-delay:2.7s"><circle cx="740" cy="180" r="42" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/><text x="740" y="192" text-anchor="middle" font-size="34">⚡</text><text x="740" y="250" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Electrical</text></g>
+<g class="bub" style="animation-delay:0.4s"><circle cx="1015" cy="180" r="42" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/><text x="1015" y="192" text-anchor="middle" font-size="34">🔥</text><text x="1015" y="250" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Fire Safety</text></g>
+<text x="600" y="276" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#22d3ee">MAINTENANCE PRACTICE</text>
+<line class="link" x1="90" y1="328" x2="1110" y2="328" stroke="#334155" stroke-width="1.6"/>
+<g class="bub" style="animation-delay:2.8s"><circle cx="190" cy="328" r="42" fill="#081426" stroke="#22d3ee" stroke-width="2.4"/><text x="190" y="340" text-anchor="middle" font-size="34">🛠</text><text x="190" y="398" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Preventive</text></g>
+<g class="bub" style="animation-delay:0.5s"><circle cx="465" cy="328" r="42" fill="#081426" stroke="#22d3ee" stroke-width="2.4"/><text x="465" y="340" text-anchor="middle" font-size="34">🏭</text><text x="465" y="398" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Plant Room</text></g>
+<g class="bub" style="animation-delay:1.2s"><circle cx="740" cy="328" r="42" fill="#081426" stroke="#22d3ee" stroke-width="2.4"/><text x="740" y="340" text-anchor="middle" font-size="34">🔍</text><text x="740" y="398" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Fault Finding</text></g>
+<g class="bub" style="animation-delay:1.9s"><circle cx="1015" cy="328" r="42" fill="#081426" stroke="#22d3ee" stroke-width="2.4"/><text x="1015" y="340" text-anchor="middle" font-size="34">🏨</text><text x="1015" y="398" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Guest Rooms</text></g>
+<text x="600" y="424" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#34d399">CONTINUOUS IMPROVEMENT</text>
+<line class="link" x1="90" y1="476" x2="1110" y2="476" stroke="#334155" stroke-width="1.6"/>
+<g class="bub" style="animation-delay:1.2s"><circle cx="190" cy="476" r="42" fill="#081426" stroke="#34d399" stroke-width="2.4"/><text x="190" y="488" text-anchor="middle" font-size="34">♻</text><text x="190" y="546" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Kaizen</text></g>
+<g class="bub" style="animation-delay:1.9s"><circle cx="465" cy="476" r="42" fill="#081426" stroke="#34d399" stroke-width="2.4"/><text x="465" y="488" text-anchor="middle" font-size="34">5S</text><text x="465" y="546" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">5S</text></g>
+<g class="bub" style="animation-delay:2.6s"><circle cx="740" cy="476" r="42" fill="#081426" stroke="#34d399" stroke-width="2.4"/><text x="740" y="488" text-anchor="middle" font-size="34">⛑</text><text x="740" y="546" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">Safety First</text></g>
+<g class="bub" style="animation-delay:0.3s"><circle cx="1015" cy="476" r="42" fill="#081426" stroke="#34d399" stroke-width="2.4"/><text x="1015" y="488" text-anchor="middle" font-size="34">📋</text><text x="1015" y="546" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#e8edf7">MEP Systems</text></g>
+</svg>

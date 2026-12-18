@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="Animated chat introduction with Biswajit Baral">
+<rect width="1200" height="620" rx="18" fill="#050d1d"/>
+<style>
+@keyframes msg{0%{opacity:0;transform:translateY(16px) scale(.97)}4%,92%{opacity:1;transform:translateY(0) scale(1)}97%,100%{opacity:0}}
+.msg{opacity:0;animation:msg 16s ease-in-out infinite}
+@keyframes dot{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
+.tdot{animation:dot 1.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.msg,.tdot{animation:none}.msg{opacity:1}}
+</style>
+<circle cx="66" cy="58" r="30" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="66" y="70" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#f59e0b">B</text>
+<text x="112" y="52" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="25" font-weight="700" fill="#e8edf7">Biswajit Baral</text>
+<text x="112" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#94a3b8">Engineering Intern · Singapore</text>
+<g class="msg" style="animation-delay:0.00s"><rect x="56" y="128" width="214" height="46" rx="16" fill="#1e293b"/><text x="78" y="158" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#e8edf7">Hey! Quick intro?</text></g>
+<g class="msg" style="animation-delay:1.55s"><rect x="384" y="186" width="760" height="46" rx="16" fill="#f97316"/><text x="406" y="216" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#1c1005">I'm Biswajit — Mechanical + M&amp;E, hotel engineering intern in Singapore.</text></g>
+<g class="msg" style="animation-delay:3.10s"><rect x="56" y="244" width="257" height="46" rx="16" fill="#1e293b"/><text x="78" y="274" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#e8edf7">What do you maintain?</text></g>
+<g class="msg" style="animation-delay:4.65s"><rect x="400" y="302" width="744" height="46" rx="16" fill="#f97316"/><text x="422" y="332" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#1c1005">HVAC, plumbing, electrical and fire-safety systems at Four Seasons.</text></g>
+<g class="msg" style="animation-delay:6.20s"><rect x="56" y="360" width="257" height="46" rx="16" fill="#1e293b"/><text x="78" y="390" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#e8edf7">Method you reach for?</text></g>
+<g class="msg" style="animation-delay:7.75s"><rect x="432" y="418" width="712" height="46" rx="16" fill="#f97316"/><text x="454" y="448" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#1c1005">Preventive maintenance, root-cause fault finding, Kaizen and 5S.</text></g>
+<g class="msg" style="animation-delay:9.30s"><rect x="56" y="476" width="182" height="46" rx="16" fill="#1e293b"/><text x="78" y="506" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="400" fill="#e8edf7">And right now?</text></g>
+<g class="msg" style="animation-delay:10.85s"><rect x="384" y="534" width="760" height="46" rx="16" fill="#f97316"/><text x="406" y="564" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="600" fill="#1c1005">Learning every day — BTech Mechanical in progress, building experience.</text></g>
+<circle class="tdot" style="animation-delay:0.0s" cx="76" cy="608" r="6" fill="#94a3b8"/>
+<circle class="tdot" style="animation-delay:0.18s" cx="98" cy="608" r="6" fill="#94a3b8"/>
+<circle class="tdot" style="animation-delay:0.36s" cx="120" cy="608" r="6" fill="#94a3b8"/>
+</svg>

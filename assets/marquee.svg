@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Scrolling list of Biswajit Baral engineering areas">
+<rect width="1200" height="84" rx="16" fill="#050d1d" stroke="#1d6fb8"/>
+<style>
+@keyframes mq2{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mq2{animation:mq2 30s linear infinite}
+@media (prefers-reduced-motion:reduce){.mq2{animation:none}}
+</style>
+<g class="mq2"><text x="0" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24" font-weight="bold" fill="#f59e0b">HVAC ◆ PLUMBING ◆ ELECTRICAL ◆ FIRE SAFETY ◆ MEP ◆ PREVENTIVE MAINTENANCE ◆ FAULT FINDING ◆ KAIZEN ◆ 5S ◆ SAFETY FIRST ◆ HOTEL ENGINEERING ◆ HVAC ◆ PLUMBING ◆ ELECTRICAL ◆ FIRE SAFETY ◆ MEP ◆ PREVENTIVE MAINTENANCE ◆ FAULT FINDING ◆ KAIZEN ◆ 5S ◆ SAFETY FIRST ◆ HOTEL ENGINEERING ◆ </text></g>
+</svg>
