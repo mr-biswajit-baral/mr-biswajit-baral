@@ -10,7 +10,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mr-biswajit-baral&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=040814&amp;title_color=f59e0b&amp;text_color=fde68a&amp;icon_color=f97316&amp;hide_border=true" alt="Biswajit Baral's live GitHub statistics" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=mr-biswajit-baral&amp;background=040814&amp;ring=f59e0b&amp;fire=f97316&amp;currStreakLabel=fde68a&amp;sideLabels=fde68a&amp;dates=94a3b8&amp;hide_border=true" alt="Biswajit Baral's live GitHub contribution streak" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=mr-biswajit-baral&amp;background=040814&amp;ring=f59e0b&amp;fire=f97316&amp;currStreakLabel=fde68a&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;sideLabels=fde68a&amp;dates=94a3b8&amp;hide_border=true" alt="Biswajit Baral's live GitHub contribution streak" width="49%" />
 </p>
 
 <p align="center">
