@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="860" viewBox="0 0 660 860" role="img" aria-label="Featured work: electric-bike diploma project, Kaizen recognition at MAHLE in 2022, fire-detection demonstration at World Skill Center">
+<rect width="660" height="860" rx="18" fill="#050d1d"/>
+<style>@keyframes rise{0%{opacity:0;transform:translateY(22px)}100%{opacity:1;transform:translateY(0)}}
+.card{opacity:0;animation:rise .7s ease-out forwards} @media (prefers-reduced-motion:reduce){*{animation:none!important}} .card{opacity:1}</style>
+<g class="card" style="animation-delay:0.00s"><rect x="28" y="30" width="604" height="248" rx="20" fill="#081426" stroke="#f59e0b" stroke-width="2"/>
+<text x="56" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#f97316">01</text>
+<text x="116" y="90" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e8edf7">🚲 Electric Bike</text>
+<text x="56" y="142" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">Diploma final-year project —</text>
+<text x="56" y="178" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">conventional bicycle converted</text>
+<text x="56" y="214" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">to electric: motor, battery,</text>
+<text x="56" y="250" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">wiring, testing, cost.</text>
+</g>
+<g class="card" style="animation-delay:0.35s"><rect x="28" y="302" width="604" height="248" rx="20" fill="#081426" stroke="#f59e0b" stroke-width="2"/>
+<text x="56" y="360" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#f97316">02</text>
+<text x="116" y="362" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e8edf7">♻ Kaizen @ MAHLE</text>
+<text x="56" y="414" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">Kaizen recognition, 2022 —</text>
+<text x="56" y="450" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">Operating Engineer Trainee,</text>
+<text x="56" y="486" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">MAHLE ANAND Thermal</text>
+<text x="56" y="522" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">Systems, Pune.</text>
+</g>
+<g class="card" style="animation-delay:0.70s"><rect x="28" y="574" width="604" height="248" rx="20" fill="#081426" stroke="#f59e0b" stroke-width="2"/>
+<text x="56" y="632" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" fill="#f97316">03</text>
+<text x="116" y="634" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" fill="#e8edf7">🔥 Fire Detection</text>
+<text x="56" y="686" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">Demonstrated fire detection</text>
+<text x="56" y="722" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">systems to Kawasaki and BMW</text>
+<text x="56" y="758" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#a8b6cc">visitors at World Skill Center.</text>
+</g>
+</svg>

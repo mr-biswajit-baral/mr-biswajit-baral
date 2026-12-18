@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="780" viewBox="0 0 660 780" role="img" aria-label="Floating engineering stack: HVAC, plumbing, electrical, fire safety, preventive maintenance, plant room, fault finding, guest rooms, Kaizen, 5S, safety first, MEP systems, learning at intern level">
+<rect width="660" height="780" rx="18" fill="#050d1d"/>
+<style>@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.bub{animation:bob 5.6s ease-in-out infinite} @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<text x="330" y="56" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="bold" fill="#f59e0b">STACK.MAP · TRAINING / INTERN LEVEL</text>
+<g class="bub" style="animation-delay:-0.00s"><circle cx="118" cy="168" r="72" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="118" y="154" text-anchor="middle" font-size="34">❄</text>
+<text x="118" y="204" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">HVAC</text></g>
+<g class="bub" style="animation-delay:-0.45s"><circle cx="330" cy="168" r="72" fill="#081426" stroke="#f97316" stroke-width="2.4"/>
+<text x="330" y="154" text-anchor="middle" font-size="34">💧</text>
+<text x="330" y="204" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">Plumbing</text></g>
+<g class="bub" style="animation-delay:-0.90s"><circle cx="542" cy="168" r="72" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="542" y="154" text-anchor="middle" font-size="34">⚡</text>
+<text x="542" y="204" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">Electrical</text></g>
+<g class="bub" style="animation-delay:-1.35s"><circle cx="118" cy="326" r="72" fill="#081426" stroke="#f97316" stroke-width="2.4"/>
+<text x="118" y="312" text-anchor="middle" font-size="34">🔥</text>
+<text x="118" y="350" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Fire</text>
+<text x="118" y="378" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Safety</text></g>
+<g class="bub" style="animation-delay:-1.80s"><circle cx="330" cy="326" r="72" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="330" y="312" text-anchor="middle" font-size="34">🛠</text>
+<text x="330" y="362" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">Preventive</text></g>
+<g class="bub" style="animation-delay:-2.25s"><circle cx="542" cy="326" r="72" fill="#081426" stroke="#f97316" stroke-width="2.4"/>
+<text x="542" y="312" text-anchor="middle" font-size="34">🏭</text>
+<text x="542" y="362" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">Plant Room</text></g>
+<g class="bub" style="animation-delay:-2.70s"><circle cx="118" cy="484" r="72" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="118" y="470" text-anchor="middle" font-size="34">🔍</text>
+<text x="118" y="508" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Fault</text>
+<text x="118" y="536" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Finding</text></g>
+<g class="bub" style="animation-delay:-3.15s"><circle cx="330" cy="484" r="72" fill="#081426" stroke="#f97316" stroke-width="2.4"/>
+<text x="330" y="470" text-anchor="middle" font-size="34">🛎</text>
+<text x="330" y="508" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Guest</text>
+<text x="330" y="536" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Rooms</text></g>
+<g class="bub" style="animation-delay:-3.60s"><circle cx="542" cy="484" r="72" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="542" y="470" text-anchor="middle" font-size="34">♻</text>
+<text x="542" y="520" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">Kaizen</text></g>
+<g class="bub" style="animation-delay:-4.05s"><circle cx="118" cy="642" r="72" fill="#081426" stroke="#f97316" stroke-width="2.4"/>
+<text x="118" y="628" text-anchor="middle" font-size="34">5S</text>
+<text x="118" y="678" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#e8edf7">5S</text></g>
+<g class="bub" style="animation-delay:-4.50s"><circle cx="330" cy="642" r="72" fill="#081426" stroke="#f59e0b" stroke-width="2.4"/>
+<text x="330" y="628" text-anchor="middle" font-size="34">🦺</text>
+<text x="330" y="666" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Safety</text>
+<text x="330" y="694" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">First</text></g>
+<g class="bub" style="animation-delay:-4.95s"><circle cx="542" cy="642" r="72" fill="#081426" stroke="#f97316" stroke-width="2.4"/>
+<text x="542" y="628" text-anchor="middle" font-size="34">🏢</text>
+<text x="542" y="666" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">MEP</text>
+<text x="542" y="694" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#e8edf7">Systems</text></g>
+</svg>
