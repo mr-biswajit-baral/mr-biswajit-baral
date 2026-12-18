@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Biswajit Baral engineering stack floating bubbles">
 <rect width="1200" height="560" rx="18" fill="#050d1d"/>
 <style>
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 .bub{animation:float 5s ease-in-out infinite}
-@keyframes dash{to{stroke-dashoffset:-40}}
+@keyframes dash{to{stroke-dashoffset:-36}}
 .link{stroke-dasharray:5 7;animation:dash 2.4s linear infinite}
 @media (prefers-reduced-motion:reduce){.bub,.link{animation:none}}
 </style>
