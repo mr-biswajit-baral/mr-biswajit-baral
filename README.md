@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ring.svg" alt="Biswajit Baral circular portrait with rotating ring and orbiting engineering icons; Mechanical and M&E Services, Technician Intern in Singapore, HVAC plumbing electrical, Kaizen and 5S" width="100%" />
+  <picture><source media="(min-width: 601px)" srcset="./assets/ring.svg" /><img src="./assets/ring-mobile.svg" alt="Biswajit Baral circular portrait with rotating ring and orbiting engineering icons; Mechanical and M&E Services, Technician Intern in Singapore, HVAC plumbing electrical, Kaizen and 5S" width="100%" /></picture>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 ## Intro
 
 <p align="center">
-  <img src="./assets/chat.svg" alt="Animated intro: Biswajit is a Mechanical and M&E hotel engineering intern in Singapore maintaining HVAC, plumbing, electrical and fire-safety systems at Four Seasons, using preventive maintenance, root-cause fault finding, Kaizen and 5S, with BTech Mechanical in progress" width="100%" />
+  <picture><source media="(min-width: 601px)" srcset="./assets/chat.svg" /><img src="./assets/chat-mobile.svg" alt="Animated intro: Biswajit is a Mechanical and M&E hotel engineering intern in Singapore maintaining HVAC, plumbing, electrical and fire-safety systems at Four Seasons, using preventive maintenance, root-cause fault finding, Kaizen and 5S, with BTech Mechanical in progress" width="100%" /></picture>
 </p>
 
 ## About
@@ -29,7 +29,7 @@ I am learning how building systems really work — HVAC, plumbing, electrical, f
 ## Engineering Stack
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Floating engineering stack bubbles: HVAC, plumbing, electrical, fire safety, preventive maintenance, plant room, fault finding, guest rooms, Kaizen, 5S, safety first and MEP systems, learning at intern level" width="100%" />
+  <picture><source media="(min-width: 601px)" srcset="./assets/stack.svg" /><img src="./assets/stack-mobile.svg" alt="Floating engineering stack bubbles: HVAC, plumbing, electrical, fire safety, preventive maintenance, plant room, fault finding, guest rooms, Kaizen, 5S, safety first and MEP systems, learning at intern level" width="100%" /></picture>
 </p>
 
 Areas from my M&E training and current internship — learning at intern level.
@@ -48,13 +48,13 @@ Areas from my M&E training and current internship — learning at intern level.
 ## Featured Work
 
 <p align="center">
-  <img src="./assets/cards.svg" alt="Featured work cards: electric-bike diploma project, Kaizen recognition at MAHLE in 2022, and fire-detection demonstration to Kawasaki and BMW visitors at World Skill Center" width="100%" />
+  <picture><source media="(min-width: 601px)" srcset="./assets/cards.svg" /><img src="./assets/cards-mobile.svg" alt="Featured work cards: electric-bike diploma project, Kaizen recognition at MAHLE in 2022, and fire-detection demonstration to Kawasaki and BMW visitors at World Skill Center" width="100%" /></picture>
 </p>
 
 ## Milestone Cabinet
 
 <p align="center">
-  <img src="./assets/milestones.svg" alt="Milestone cabinet: Diploma Mechanical 2021, MAHLE Operating Engineer Trainee 2022, Kaizen recognition 2022, M&E training at World Skill Center 2025 to 2026, Four Seasons internship current, BTech Mechanical in progress" width="100%" />
+  <picture><source media="(min-width: 601px)" srcset="./assets/milestones.svg" /><img src="./assets/milestones-mobile.svg" alt="Milestone cabinet: Diploma Mechanical 2021, MAHLE Operating Engineer Trainee 2022, Kaizen recognition 2022, M&E training at World Skill Center 2025 to 2026, Four Seasons internship current, BTech Mechanical in progress" width="100%" /></picture>
 </p>
 
 ## Experience
