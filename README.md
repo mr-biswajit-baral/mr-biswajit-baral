@@ -1,16 +1,24 @@
 <h1 align="center">Biswajit Baral</h1>
 
 <p align="center">
+  <img src="./assets/ring.svg" alt="Biswajit Baral circular portrait with rotating ring and orbiting engineering icons; Mechanical and M&E Services, Technician Intern in Singapore, HVAC plumbing electrical, Kaizen and 5S" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/hero.svg" alt="Animated terminal-style profile hero for Biswajit Baral: clear particle portrait morphing into a gear and an HVAC fan, beside a SYSTEM.INFO panel with his real role, field, education and contact" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mr-biswajit-baral&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=040814&amp;title_color=38bdf8&amp;text_color=c4b5fd&amp;icon_color=22d3ee&amp;hide_border=true" alt="Biswajit Baral's live GitHub statistics" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=mr-biswajit-baral&amp;background=040814&amp;ring=22d3ee&amp;fire=7c3aed&amp;currStreakLabel=c4b5fd&amp;sideLabels=c4b5fd&amp;dates=94a3b8&amp;hide_border=true" alt="Biswajit Baral's live GitHub contribution streak" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mr-biswajit-baral&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;bg_color=040814&amp;title_color=f59e0b&amp;text_color=fde68a&amp;icon_color=f97316&amp;hide_border=true" alt="Biswajit Baral's live GitHub statistics" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=mr-biswajit-baral&amp;background=040814&amp;ring=f59e0b&amp;fire=f97316&amp;currStreakLabel=fde68a&amp;sideLabels=fde68a&amp;dates=94a3b8&amp;hide_border=true" alt="Biswajit Baral's live GitHub contribution streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/7c3aed/mr-biswajit-baral" alt="Biswajit Baral's live GitHub contribution graph" width="100%" />
+  <img src="./assets/crane.svg" alt="Animated crane lifting a gear: building in public, one real update at a time" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/f97316/mr-biswajit-baral" alt="Biswajit Baral's live GitHub contribution graph" width="100%" />
 </p>
 
 <p align="center">
@@ -25,6 +33,10 @@
 </p>
 
 ---
+
+<p align="center">
+  <img src="./assets/chat.svg" alt="Animated intro: Biswajit is a Mechanical and M&E hotel engineering intern in Singapore maintaining HVAC, plumbing, electrical and fire-safety systems at Four Seasons, using preventive maintenance, root-cause fault finding, Kaizen and 5S, with BTech Mechanical in progress" width="100%" />
+</p>
 
 ## About
 
@@ -43,25 +55,11 @@ I am learning how building systems really work — HVAC, plumbing, electrical, f
 
 ## Engineering Stack
 
-### Building Services
+<p align="center">
+  <img src="./assets/stack.svg" alt="Floating engineering stack bubbles: HVAC, plumbing, electrical, fire safety, preventive maintenance, plant room, fault finding, guest rooms, Kaizen, 5S, safety first and MEP systems, learning at intern level" width="100%" />
+</p>
 
-![HVAC and Air Conditioning](https://img.shields.io/badge/HVAC%20%26%20Air%20Conditioning-0369a1?style=for-the-badge)
-![Plumbing and Piping](https://img.shields.io/badge/Plumbing%20%26%20Piping-075985?style=for-the-badge)
-![Electrical Troubleshooting](https://img.shields.io/badge/Electrical%20Troubleshooting-b45309?style=for-the-badge)
-![Fire Detection and Safety](https://img.shields.io/badge/Fire%20Detection%20%26%20Safety-b91c1c?style=for-the-badge)
-
-### Maintenance Practice
-
-![Preventive Maintenance](https://img.shields.io/badge/Preventive%20Maintenance-0e7490?style=for-the-badge)
-![Facility and MEP Maintenance](https://img.shields.io/badge/Facility%20%2F%20MEP%20Maintenance-0369a1?style=for-the-badge)
-![Plant Room Operations](https://img.shields.io/badge/Plant%20Room%20Operations-1d4ed8?style=for-the-badge)
-![Fault Finding](https://img.shields.io/badge/Fault%20Finding-7c3aed?style=for-the-badge)
-
-### Continuous Improvement
-
-![Kaizen](https://img.shields.io/badge/Kaizen-047857?style=for-the-badge)
-![5S](https://img.shields.io/badge/5S-047857?style=for-the-badge)
-![Safety First](https://img.shields.io/badge/Safety%20First-b45309?style=for-the-badge)
+Areas from my M&E training and current internship — learning at intern level.
 
 ## Engineering Areas — Honest Levels
 
@@ -82,11 +80,15 @@ I am learning how building systems really work — HVAC, plumbing, electrical, f
 
 ## Featured Work
 
-| Work | What it was |
-| --- | --- |
-| **01 · Electric-bike project** | Diploma final-year project: converted a conventional bicycle into an electric bike — motor and battery selection, wiring, performance testing, and cost optimisation. |
-| **02 · Kaizen recognition — MAHLE** | Earned in 2022 while working as an Operating Engineer Trainee at MAHLE ANAND Thermal Systems, Pune. |
-| **03 · Fire-detection demonstration** | Demonstrated fire detection systems to Kawasaki and BMW visitors while training at World Skill Center (a training demonstration). |
+<p align="center">
+  <img src="./assets/cards.svg" alt="Featured work cards: electric-bike diploma project, Kaizen recognition at MAHLE in 2022, and fire-detection demonstration to Kawasaki and BMW visitors at World Skill Center" width="100%" />
+</p>
+
+## Milestone Cabinet
+
+<p align="center">
+  <img src="./assets/milestones.svg" alt="Milestone cabinet: Diploma Mechanical 2021, MAHLE Operating Engineer Trainee 2022, Kaizen recognition 2022, M&E training at World Skill Center 2025 to 2026, Four Seasons internship current, BTech Mechanical in progress" width="100%" />
+</p>
 
 ## Experience
 
@@ -108,6 +110,10 @@ I am learning how building systems really work — HVAC, plumbing, electrical, f
 ## Contact
 
 LinkedIn is my public contact: **[linkedin.com/in/biswajit-baral-431154387](https://www.linkedin.com/in/biswajit-baral-431154387)**
+
+<p align="center">
+  <img src="./assets/marquee.svg" alt="Scrolling engineering areas: HVAC, plumbing, electrical, fire safety, MEP, preventive maintenance, fault finding, Kaizen, 5S, safety first, hotel engineering" width="100%" />
+</p>
 
 ---
 
